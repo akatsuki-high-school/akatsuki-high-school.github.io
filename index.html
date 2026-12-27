@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#F8F5EC">
+  <meta name="description" content="ยินดีต้อนรับสู่ AKATSUKI HIGH SCHOOL เข้าร่วมคอมมูนิตี้และพบเพื่อนใหม่">
+  <title>AKATSUKI HIGH SCHOOL | Welcome</title>
+  <style>
+    :root { color-scheme: light; --cream: #F8F5EC; --pink: #F3D0D2; --lavender: #C5B4E3; --ink: #29252D; --rose: #C9869D; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; min-height: 100svh; display: grid; place-items: center; padding: max(16px, env(safe-area-inset-top)) max(20px, env(safe-area-inset-right)) max(24px, env(safe-area-inset-bottom)) max(16px, env(safe-area-inset-left)); background: var(--cream); color: var(--ink); font-family: system-ui, -apple-system, sans-serif; }
+    main { width: min(100%, 430px); overflow: hidden; border: 2px solid var(--ink); border-radius: 26px; background: var(--cream); box-shadow: 6px 7px 0 #dec8c3; animation: arrive 240ms ease-out both; }
+    .hero { position: relative; padding: 34px 24px 30px; text-align: center; background-color: var(--cream); background-image: linear-gradient(#c9869d30 1px, transparent 1px), linear-gradient(90deg, #c9869d30 1px, transparent 1px); background-size: 30px 30px; }
+    .logo { position: absolute; top: 12px; right: 12px; width: 48px; height: 48px; object-fit: contain; border-radius: 12px; }
+    .eyebrow { display: inline-block; padding: 7px 15px; border: 2px solid var(--ink); border-radius: 999px; background: var(--pink); box-shadow: 3px 3px 0 var(--ink); font-size: 11px; font-weight: 900; letter-spacing: .14em; }
+    h1 { margin: 28px 0 18px; font-size: clamp(29px, 9vw, 42px); line-height: 1.06; letter-spacing: -.045em; font-weight: 900; }
+    .intro { margin: 0 auto 35px; line-height: 1.65; font-size: 15px; font-weight: 500; }
+    .links { display: grid; gap: 13px; }
+    .button { position: relative; display: flex; align-items: center; justify-content: center; min-height: 52px; padding: 11px 48px; border: 2px solid var(--ink); border-radius: 999px; background: var(--pink); box-shadow: 3px 4px 0 var(--ink); color: var(--ink); text-decoration: none; font-size: 15px; font-weight: 800; line-height: 1.4; transition: transform 200ms ease, box-shadow 200ms ease; -webkit-tap-highlight-color: transparent; }
+    .button.primary { background: var(--lavender); }
+    .icon-frame { position: absolute; left: 14px; display: grid; place-items: center; width: 34px; height: 34px; border-radius: 8px; background: #ffffffa6; }
+    .button-icon { display: block; width: 28px; height: 28px; object-fit: contain; border-radius: 5px; }
+    .arrow { position: absolute; right: 17px; font-size: 19px; }
+    @media (hover: hover) { .button:hover { transform: translateY(-2px); box-shadow: 3px 6px 0 var(--ink); } }
+    .button:active { transform: translateY(2px); box-shadow: 3px 2px 0 var(--ink); }
+    .button:focus-visible { outline: 3px solid var(--rose); outline-offset: 5px; }
+    .community { padding: 23px 20px; text-align: center; background: var(--pink); }
+    .community h2 { margin: 0; font-size: 19px; font-weight: 900; letter-spacing: -.02em; }
+    .community p { margin: 8px 0 0; line-height: 1.7; font-size: 14px; }
+    footer { padding: 16px 12px; text-align: center; background: #e9c9c3; font-size: 10px; font-weight: 800; letter-spacing: .1em; }
+    .eyebrow, h1, .intro, .links .button, .community, footer { animation: reveal 240ms ease-out backwards; }
+    .eyebrow { animation-delay: 80ms; } h1 { animation-delay: 150ms; } .intro { animation-delay: 220ms; }
+    .links .button:nth-child(1) { animation-delay: 290ms; } .links .button:nth-child(2) { animation-delay: 360ms; } .links .button:nth-child(3) { animation-delay: 430ms; }
+    .community, footer { animation-delay: 500ms; }
+    @keyframes reveal { from { opacity: .35; } to { opacity: 1; } }
+    @keyframes arrive { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    @media (max-width: 360px) { .hero { padding: 30px 18px 26px; } .logo { width: 42px; height: 42px; } h1 { margin-top: 22px; } }
+    @media (prefers-reduced-motion: reduce) { main, .eyebrow, h1, .intro, .links .button, .community, footer { animation: none; } .button { transition: none; } }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <img class="logo" src="logo.png" width="48" height="48" alt="โลโก้ AKATSUKI HIGH SCHOOL">
+      <span class="eyebrow">WELCOME ✳</span>
+      <h1>AKATSUKI<br>HIGH SCHOOL</h1>
+      <p class="intro">โรงเรียนออนไลน์ที่ไม่ได้มีไว้แค่เรียน แต่มีไว้ให้คุณได้พบเพื่อนใหม่ด้วย ♡</p>
+      <nav class="links" aria-label="ลิงก์ของ AKATSUKI HIGH SCHOOL">
+        <a class="button primary" href="https://discord.gg/9pHthaPq4V"><span class="icon-frame" aria-hidden="true"><img class="button-icon" src="discord.png" width="30" height="30" alt=""></span>เข้าร่วม Discord <span class="arrow" aria-hidden="true">↗</span></a>
+        <a class="button" href="https://akts-knowledge.com/"><span class="icon-frame" aria-hidden="true"><img class="button-icon" src="logo.png" width="30" height="30" alt=""></span>เข้าสู่เว็บไซต์ <span class="arrow" aria-hidden="true">↗</span></a>
+        <a class="button" href="https://www.instagram.com/akatsukihigh/?hl=en-in"><span class="icon-frame" aria-hidden="true"><img class="button-icon" src="instagram.png" width="30" height="30" alt=""></span>ติดตาม Instagram <span class="arrow" aria-hidden="true">↗</span></a>
+      </nav>
+    </section>
+    <section class="community">
+      <h2>YOUR PLACE IS HERE ♡</h2>
+      <p>ไม่ว่าจะมาจากที่ไหน<br>ที่นี่ก็มีที่สำหรับคุณ</p>
+    </section>
+    <footer>AKATSUKI HIGH SCHOOL COMMUNITY ✳</footer>
+  </main>
+</body>
+</html>
+
+
